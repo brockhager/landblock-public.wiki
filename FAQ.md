@@ -1,5 +1,3 @@
-# FAQ
-
 Frequently asked questions about Landblock. If your question isn't here, check the [Community & Participation](Community-and-Participation.md) page or open a discussion.
 
 ## General Questions
