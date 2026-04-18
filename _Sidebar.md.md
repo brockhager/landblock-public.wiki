@@ -12,7 +12,7 @@
 - [[Developer-Docs]]
 - [[Contract Addresses]] 
 - [[API Reference]] 
-- Integration Guide (Coming Soon)
+- [[Integration Guide]]
 
 ## Governance (Coming Soon)
 - Constitution
