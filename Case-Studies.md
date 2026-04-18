@@ -1,5 +1,3 @@
-# Case Studies
-
 Real-world examples of how Landblock could work in practice. These are based on the Peru pilot reference and hypothetical scenarios for different adoption contexts.
 
 ## Peru Pilot (Reference Implementation)
