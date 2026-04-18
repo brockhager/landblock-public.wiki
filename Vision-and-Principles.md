@@ -37,4 +37,4 @@ Landblock starts with Peru as our reference pilot (SUNARP for Mirror Mode, COFOP
 
 Our goal: Make land records as verifiable as bank balances, as interoperable as email, and as sovereign as national borders.
 
-→ Next: [How It Works](How-It-Works.md)
+→ Next: [How It Works](How-It-Works)
