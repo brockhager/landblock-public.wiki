@@ -38,7 +38,7 @@ Every record has three timestamps:
 
 ## Contract Addresses (Testnet - Amoy)
 
-- **LandblockGovernance**: 0x65FBa64d0E9a443fA4165D7d77252eFDdD637dEb
+- **LandblockGovernance**: [0x65FBa64d0E9a443fA4165D7d77252eFDdD637dEb](https://amoy.polygonscan.com/address/0x65FBa64d0E9a443fA4165D7d77252eFDdD637dEb)
 - **DummyAdminSurface**: 0x15561ca6726c2DBe3631Ef4Fb4ff9730bC80C257
 
 *Mainnet addresses TBD after Phase 7 audit.*
