@@ -33,7 +33,7 @@ Landblock prioritizes security through rigorous development practices, independe
 
 ### Audit Reports
 Public audit reports will be linked here once completed. Past reports:
-- [Phase 2 Governance Audit](https://example.com/phase2-audit) (Internal)
+- [Phase 2 Governance Audit](https://example.com/phase2-audit) (Internal) (Coming Soon)
 
 ## Known Risks & Mitigations
 
