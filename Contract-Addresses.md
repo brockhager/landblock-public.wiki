@@ -48,4 +48,4 @@ To interact with contracts:
 - Polygon RPC: https://polygon-rpc.com/ (mainnet) or https://rpc-amoy.polygon.technology/ (testnet).
 - Gas fees sponsored via Paymaster for registered users.
 
-→ Next: [API Reference](API-Reference.md) | Back to [Developer Docs](Developer-Docs)
+→ Next: [API Reference](API-Reference) | Back to [Developer Docs](Developer-Docs)
