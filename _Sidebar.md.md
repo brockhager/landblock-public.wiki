@@ -10,8 +10,8 @@
 
 ## Developer Docs 
 - [[Developer-Docs]]
-- Contract Addresses (Coming Soon)
-- API Reference
+- [[Contract Addresses]] 
+- API Reference (Coming Soon)
 - Integration Guide
 
 ## Governance (Coming Soon)
