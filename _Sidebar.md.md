@@ -14,7 +14,7 @@
 - [[API Reference]] 
 - [[Integration Guide]]
 
-## Governance (Coming Soon)
+## Governance
 - [[Governance-Docs]]
 - Constitution
 - DAO Operations
