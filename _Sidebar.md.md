@@ -15,6 +15,7 @@
 - [[Integration Guide]]
 
 ## Governance (Coming Soon)
+- [[Governance-Docs]]
 - Constitution
 - DAO Operations
 - Token Economics
