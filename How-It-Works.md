@@ -46,4 +46,4 @@ This handles retroactive corrections, late evidence, and temporal disputes preci
 3. Bob's bank verifies proof via Federation Liaison Service.
 4. Transaction completes with cryptographic assurance.
 
-→ Next: [Roadmap](Roadmap.md)
+→ Next: [Roadmap](Roadmap)
