@@ -4,7 +4,7 @@ A comprehensive guide to Landblock terminology. Terms are organized alphabetical
 
 **Account Abstraction**: ERC-4337 standard allowing users to pay fees in any token or sponsor transactions. Landblock uses this for gas-free experiences.
 
-**ADR (Architectural Decision Record)**: Documents explaining key design choices. See [How It Works](How-It-Works.md) for examples.
+**ADR (Architectural Decision Record)**: Documents explaining key design choices. See [How It Works](How-It-Works) for examples.
 
 ## B
 
