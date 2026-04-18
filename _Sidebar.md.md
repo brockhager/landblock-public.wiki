@@ -18,4 +18,4 @@
 - [[Governance-Docs]]
 - [[Constitution]]
 - [[DAO-Operations]]
-- Token Economics
+- [[Token-Economics]]
