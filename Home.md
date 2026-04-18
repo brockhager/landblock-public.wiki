@@ -27,4 +27,4 @@ Built on Polygon PoS with Solidity smart contracts, SpruceID DIDs, IPFS/Filecoin
 - **[How It Works](How-It-Works.md)**: Plain-language explanation of the protocol.
 - **[Roadmap](Roadmap.md)**: 8-phase development plan and current status.
 
-→ Next: [Vision & Principles](Vision-and-Principles.md)
+→ Next: [Vision & Principles](Vision-and-Principles)
