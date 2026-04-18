@@ -35,7 +35,7 @@ The Landblock Constitution (v0.4.5) is the binding governance document that defi
 - Amendments require 85% LGT supermajority.
 
 ## Full Document
-[Read the complete Constitution](../../CONSTITUTION.md)
+[Read the complete Constitution](https://github.com/brockhager/landblock-public/blob/main/CONSTITUTION.md)
 
 ## Current Status
 - **Phase 2 Active**: Governance contracts live on Amoy testnet.
