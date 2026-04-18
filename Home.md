@@ -24,5 +24,6 @@ Built on Polygon PoS with Solidity smart contracts, SpruceID DIDs, IPFS/Filecoin
 - **[Vision & Principles](Vision-and-Principles)**: Why federation matters and our core philosophy.
 - **[How It Works](How-It-Works)**: Plain-language explanation of the protocol.
 - **[Roadmap](Roadmap)**: 8-phase development plan and current status.
+- **[Developer-Docs](Developer-Docs)**: 8-phase development plan and current status.
 
 → Next: [Vision & Principles](Vision-and-Principles)
