@@ -11,8 +11,8 @@
 ## Developer Docs 
 - [[Developer-Docs]]
 - [[Contract Addresses]] 
-- API Reference (Coming Soon)
-- Integration Guide
+- [[API Reference]] 
+- Integration Guide (Coming Soon)
 
 ## Governance (Coming Soon)
 - Constitution
