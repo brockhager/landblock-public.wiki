@@ -15,7 +15,7 @@ The binding governance document (v0.4.5) defines immutable principles:
 - Neutrality lock: 85% LGT approval + 90-day deliberation for core changes.
 - Sovereignty preserved: Registries retain full authority.
 
-[Read the full Constitution](../../CONSTITUTION.md)
+[Read the full Constitution](CONSTITUTION)
 
 ## Token Model
 
