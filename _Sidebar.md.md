@@ -2,7 +2,7 @@
 
 ## Overview
 - [[Home]]
-- [[Vision & Principles]]
+- [[Vision-and-Principles]]
 - [[How It Works]]
 
 ## Roadmap
