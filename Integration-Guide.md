@@ -159,8 +159,8 @@ function SpatialUnitsList() {
 
 ## Resources
 
-- **Docs**: [Contract Addresses](Contract-Addresses.md), [API Reference](API-Reference.md)
+- **Docs**: [Contract Addresses](Contract-Addresses), [API Reference](API-Reference)
 - **Examples**: Check private repo for sample code.
 - **Support**: Open issues on GitHub or contact team.
 
-→ Next: [Governance Docs](Governance-Docs.md) | Back to [Developer Docs](Developer-Docs.md)
+→ Next: [Governance Docs](Governance-Docs) | Back to [Developer Docs](Developer-Docs)
