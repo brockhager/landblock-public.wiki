@@ -55,4 +55,4 @@ Every record has three timestamps:
 - **Security**: Audit processes, bug bounty program.
 - **Governance**: Proposing protocol changes via Aragon DAO.
 
-→ Next: [Contract Addresses](Contract-Addresses) | Back to [Home](../Home)
+→ Next: [Contract Addresses](Contract-Addresses) | Back to [Home](https://github.com/brockhager/landblock-public/wiki)
