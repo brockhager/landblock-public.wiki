@@ -1,5 +1,3 @@
-# Home
-
 Landblock is a blockchain-based federation protocol that connects multiple sovereign land registries without replacing them. Government registries remain the authoritative source of truth for land records. Instead, Landblock enables registries to issue cryptographic proofs that are verified and stored as immutable metadata on the Polygon blockchain, creating a shared trust fabric for cross-jurisdiction verification of land claims, identity, and evidence exchange.
 
 ## The Problem Landblock Solves
