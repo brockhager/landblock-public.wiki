@@ -154,4 +154,4 @@ Cross-registry verification proofs.
 - **Python**: `gql` library.
 - **Integration Examples**: See [Integration Guide](Integration-Guide.md).
 
-→ Next: [Integration Guide](Integration-Guide.md) | Back to [Developer Docs](Developer-Docs.md)
+→ Next: [Integration Guide](Integration-Guide.md) | Back to [Developer Docs](Developer-Docs)
