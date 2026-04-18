@@ -152,6 +152,6 @@ Cross-registry verification proofs.
 
 - **JavaScript**: Use `graphql-request` or Apollo Client.
 - **Python**: `gql` library.
-- **Integration Examples**: See [Integration Guide](Integration-Guide.md).
+- **Integration Examples**: See [Integration Guide](Integration-Guide).
 
-→ Next: [Integration Guide](Integration-Guide.md) | Back to [Developer Docs](Developer-Docs)
+→ Next: [Integration Guide](Integration-Guide) | Back to [Developer Docs](Developer-Docs)
