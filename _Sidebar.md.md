@@ -17,5 +17,5 @@
 ## Governance
 - [[Governance-Docs]]
 - [[Constitution]]
-- DAO Operations
+- [[DAO-Operations]]
 - Token Economics
